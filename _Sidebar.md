@@ -8,18 +8,19 @@
 * [🎨 Design & Styling](https://github.com/pmvdbijl7/matching-app/wiki/Design-&-Styling)
 
 ## Features
-* [🗝 Login](https://github.com/pmvdbijl7/matching-app/wiki/Login)
-* [✏ Account CRUD](https://github.com/pmvdbijl7/matching-app/wiki/Account-CRUD)
-* [👍 Liking](https://github.com/pmvdbijl7/matching-app/wiki/Liking)
+[🗝 Login](https://github.com/pmvdbijl7/matching-app/wiki/Login)
+[✏ Account CRUD](https://github.com/pmvdbijl7/matching-app/wiki/Account-CRUD)
+[👍 Liking](https://github.com/pmvdbijl7/matching-app/wiki/Liking)
 
-## Configuration
-* [🌳 Version Control](https://github.com/pmvdbijl7/matching-app/wiki/Version-Control)
-* [👔 Coding standards](https://github.com/pmvdbijl7/matching-app/wiki/Coding-Standards)
-* [📡 Deployment](https://github.com/pmvdbijl7/matching-app/wiki/Deployment)
+## Tech
+[🌳 Version Control](https://github.com/pmvdbijl7/matching-app/wiki/Version-Control)
+[📦 NPM packages](https://github.com/pmvdbijl7/matching-app/wiki/NPM-packages)
+[👔 Coding standards](https://github.com/pmvdbijl7/matching-app/wiki/Coding-Standards)
+[📡 Deployment](https://github.com/pmvdbijl7/matching-app/wiki/Deployment)
 
 ## Server-side
-* [📰 Templating engine](https://github.com/pmvdbijl7/matching-app/wiki/Templating-engine)
-* [🗄 Database structure](https://github.com/pmvdbijl7/matching-app/wiki/Database-Structure)
+[📰 Templating engine](https://github.com/pmvdbijl7/matching-app/wiki/Templating-engine)
+[🗄 Database structure](https://github.com/pmvdbijl7/matching-app/wiki/Database-Structure)
 
 ## Meta
-* [🔖 Resources](https://github.com/pmvdbijl7/matching-app/wiki/Resources)
+[🔖 Resources](https://github.com/pmvdbijl7/matching-app/wiki/Resources)
