@@ -11,3 +11,5 @@ For this project we wrote a Job Story for every feature we wanted to build:
 **When** I don't feel like dating anymore, **I want** to delete my account, **So** I cannot be found as a potential match.
 ### Liking:
 **When** I like someone, **I want** to give them a "like", **So** we can possibly have a match later on.
+### Genre Specific:
+**When** I want to date and use the app, **I want** to be able to match with people that are interested in the same genre, **So** I can find a quality match.
