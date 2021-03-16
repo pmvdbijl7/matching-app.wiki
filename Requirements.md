@@ -5,7 +5,8 @@ We have created a requirements list based on the job stories. This list is sorte
 1. The user must be able to register to the app and create a profile.
 2. The user must be able to login to the app.
 3. The user must be able to update his/her profile.
-4. 
+4. The user must be able to delete his/her profile.
+5. 
 
 ### Should have
 
