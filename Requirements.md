@@ -11,5 +11,7 @@ We have created a requirements list based on the job stories. This list is sorte
 ### Should have
 
 ### Could have
+1. The user can view other profiles that are interested in the same genre.
+2. 
 
 ### Won't have
