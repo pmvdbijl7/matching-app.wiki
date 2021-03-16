@@ -8,6 +8,6 @@ For this project we wrote a Job Story for every feature we wanted to build:
 ### Update Profile:
 **When** my profile is outdated, **I want** to update it, **So** everyone gets the right idea about me.
 ### Delete Account:
-**When** I don't feel like dating anymore, **I want** to delete my account, **So** everyone can't find me as a potential match.
+**When** I don't feel like dating anymore, **I want** to delete my account, **So** I cannot be found as a potential match.
 ### Liking:
 **When** I like someone, **I want** to give them a "like", **So** we can possibly have a match later on.
