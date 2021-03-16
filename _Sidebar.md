@@ -1,25 +1,35 @@
 # Table of Contents
 
 ## Concept
-* [💡 Ideas & Concept](https://github.com/pmvdbijl7/matching-app/wiki/Ideas-&-Concept)
-* [💭 Job Stories](https://github.com/pmvdbijl7/matching-app/wiki/Job-Stories)
-* [🧾 Requirements](https://github.com/pmvdbijl7/matching-app/wiki/Requirements)
-* [📱 Interface](https://github.com/pmvdbijl7/matching-app/wiki/Interface)
-* [🎨 Design & Styling](https://github.com/pmvdbijl7/matching-app/wiki/Design-&-Styling)
+[💡 Ideas & Concept](https://github.com/pmvdbijl7/matching-app/wiki/Ideas-&-Concept)
+
+[💭 Job Stories](https://github.com/pmvdbijl7/matching-app/wiki/Job-Stories)
+
+[🧾 Requirements](https://github.com/pmvdbijl7/matching-app/wiki/Requirements)
+
+[📱 Interface](https://github.com/pmvdbijl7/matching-app/wiki/Interface)
+
+[🎨 Design & Styling](https://github.com/pmvdbijl7/matching-app/wiki/Design-&-Styling)
 
 ## Features
 [🗝 Login](https://github.com/pmvdbijl7/matching-app/wiki/Login)
+
 [✏ Account CRUD](https://github.com/pmvdbijl7/matching-app/wiki/Account-CRUD)
+
 [👍 Liking](https://github.com/pmvdbijl7/matching-app/wiki/Liking)
 
 ## Tech
 [🌳 Version Control](https://github.com/pmvdbijl7/matching-app/wiki/Version-Control)
+
 [📦 NPM packages](https://github.com/pmvdbijl7/matching-app/wiki/NPM-packages)
+
 [👔 Coding standards](https://github.com/pmvdbijl7/matching-app/wiki/Coding-Standards)
+
 [📡 Deployment](https://github.com/pmvdbijl7/matching-app/wiki/Deployment)
 
 ## Server-side
 [📰 Templating engine](https://github.com/pmvdbijl7/matching-app/wiki/Templating-engine)
+
 [🗄 Database structure](https://github.com/pmvdbijl7/matching-app/wiki/Database-Structure)
 
 ## Meta
