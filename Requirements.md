@@ -14,7 +14,7 @@ We have created a requirements list based on the job stories. This list is sorte
 
 ### Could
 1. Be able to set a radius for distance.
-2. Be able to like or dislike other users.
+2. Be able to like or dislikes other users.
 
 ### Won't
 1. Be able to swipe for likes or dislike.
