@@ -8,19 +8,19 @@ A relational database is a database that has items which have relations with oth
 This means 1 item from a certain table/collection only has a relation with 1 item from another table/collection and that item only has 1 relation with the other item.
 ##### Example:
 A class only has one SLB coach and that SLB coach only guides one class.
-![One-To-One relationship example](https://github.com/pmvdbijl7/matching-app/wiki/resources/relational-database-one-to-one.png | width=75)
+![One-To-One relationship example](https://github.com/pmvdbijl7/matching-app/wiki/resources/relational-database-one-to-one.png)
 
 #### One-To-Many (1:N)
 This means 1 item from a certain table/collection can have a relation with multiple items from another table/collection and those items only have 1 relation with the other item.
 ##### Example:
 A social media site has users, a user can write multiple messages, but each message is only be written by that one user.
-![One-To-Many relationship example](https://github.com/pmvdbijl7/matching-app/wiki/resources/relational-database-one-to-many.png | width=75)
+![One-To-Many relationship example](https://github.com/pmvdbijl7/matching-app/wiki/resources/relational-database-one-to-many.png)
 
 #### Many-To-Many (N:N)
 This means multiple items from a certain table/collection can have a relation with multiple items from another table/collection and vice versa. In a Relational Database a Many-To-Many relation needs an association table (also known as join or junction table) because an attribute of an entity can only have one value assigned, but because MongoDB is document based it can save multiple ID's of other items in an array or object.
 ##### Example:
 A subject is given to multiple students and a student follows multiple subjects.
-![One-To-One relationship example](https://github.com/pmvdbijl7/matching-app/wiki/resources/relational-database-many-to-many.png | width=75)
+![One-To-One relationship example](https://github.com/pmvdbijl7/matching-app/wiki/resources/relational-database-many-to-many.png)
 
 ## Examples within our project
 ### User 'Liking' other users' profiles
