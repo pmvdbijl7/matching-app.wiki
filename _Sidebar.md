@@ -16,10 +16,10 @@
 
 [✏ Account CRUD](https://github.com/pmvdbijl7/matching-app/wiki/Account-CRUD)
 
-[👍 Liking](https://github.com/pmvdbijl7/matching-app/wiki/Liking)
+[👍 Liking (Joris)](https://github.com/pmvdbijl7/matching-app/wiki/Liking-(Joris))
 
 ## Topics
-[🔗 Relational Database](https://github.com/pmvdbijl7/matching-app/wiki/Relational-Database-(Joris))
+[🔗 Relational Database (Joris)](https://github.com/pmvdbijl7/matching-app/wiki/Relational-Database-(Joris))
 
 ## Tech
 [🌳 Version Control](https://github.com/pmvdbijl7/matching-app/wiki/Version-Control)
