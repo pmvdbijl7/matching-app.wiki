@@ -18,6 +18,9 @@
 
 [👍 Liking](https://github.com/pmvdbijl7/matching-app/wiki/Liking)
 
+## Topics
+[🔗 Relational Database](https://github.com/pmvdbijl7/matching-app/wiki/Relational-Database)
+
 ## Tech
 [🌳 Version Control](https://github.com/pmvdbijl7/matching-app/wiki/Version-Control)
 
