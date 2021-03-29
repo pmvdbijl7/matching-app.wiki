@@ -31,8 +31,11 @@ section {
 ```
 
 ## Sass used in our project
-My first step to use Sass, was to install the live Sass compiler in VS Code. This will turn the Sass code into CSS, because the browser can't read Sass. 
+My first step to use Sass, was to install the live Sass compiler in VS Code. This will turn the Sass code into CSS, because the browser can't read Sass.
+ 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/112823189-422b8600-9089-11eb-9073-6877045d8772.JPG)
+
+The next step that I took was to create a ```style.scss``` file and wrote some code in this file. With the activation of the live Sass compiler, there will be a ```style.css``` and a ```style.css.map``` generated. This is necessary, because this will turn your Sass code into css.
 
 
 
