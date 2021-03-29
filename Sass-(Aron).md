@@ -15,4 +15,19 @@ h1 {
     }
 ```
 
+Another example that you can use with Sass is the concept of nesting. You can nest child elements into parent elements to keep your code organized but also to type less code. See the example below.
+```css
+section {
+    background-color: red;
+    p {
+        font-size: 0.2rem;
+        &:first-of-type {
+            font-size: 1.2rem;
+        }
+        &:last-of-type {
+            font-size: 3rem;
+        }
+    }
+```
+
 
