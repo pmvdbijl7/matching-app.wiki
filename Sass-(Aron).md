@@ -3,5 +3,5 @@
 Sass is a preprocessor scripting language that is compiled into CSS. A preprocessor is a program that processes its input data to produce output that is used as input to another program. The output is said to be a preprocessed form of the input data, which is often used programs like compilers.
 
 ## Why use Sass
-The Sass syntax has been developed to keep large and complicated style files organized. This is the case, because users can use the concept of Object Oriented Programming (OOP) with Sass. This means that you can split your develop code in smaller packages.
+The Sass syntax has been developed to keep large and complicated style files organized. This is the case, because users can use the concept of Object Oriented Programming (OOP) with Sass. This means that you can develop your code in smaller packages. A few other examples of the usage of Sass are that you can use variables, for example, for colors. Because the colors are defined in one place as variables, you can be sure that you use the same colors everywhere. If you ever want to change a color, you only have to change it in one place.
 
