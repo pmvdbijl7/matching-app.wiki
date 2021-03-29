@@ -25,6 +25,8 @@
 
 [🧑🏻‍🍳  API (Christiaan)](https://github.com/pmvdbijl7/matching-app/wiki/API-Christiaan)
 
+[💳 PassportJS (Patrick)](https://github.com/pmvdbijl7/matching-app/wiki/PassportJS-(Patrick))
+
 ## Tech
 [🌳 Version Control](https://github.com/pmvdbijl7/matching-app/wiki/Version-Control)
 
