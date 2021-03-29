@@ -13,7 +13,7 @@ There are four main types of APIs (RapidAPI Staff, 2021):
 
 ## Web service APIs
 
-The following are the most used web services:
+The following are the most used web services (Rungta, 2021):
 
 **- SOAP**
 **- REST**
@@ -24,8 +24,8 @@ The services about to be mentiones are the most used types of web service APIs.
 
 ### Sources
 
-Hoffman, C. (2018, 20 maart). What Is an API? How-To Geek. https://www.howtogeek.com/343877/what-is-an-api/
+Hoffman, C. (2018, 20 march). What Is an API? How-To Geek. https://www.howtogeek.com/343877/what-is-an-api/
 
 RapidAPI Staff. (2021, 8 januari). Types of APIs. The Last Call - RapidAPI Blog. https://rapidapi.com/blog/types-of-apis/
 
-Rungta, K. (2021, 18 maart). API vs Web Service: What’s the Difference? Guru99. https://www.guru99.com/api-vs-web-service-difference.html
+Rungta, K. (2021, 18 march). API vs Web Service: What’s the Difference? Guru99. https://www.guru99.com/api-vs-web-service-difference.html
