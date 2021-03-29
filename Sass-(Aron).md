@@ -37,5 +37,8 @@ My first step to use Sass, was to install the live Sass compiler in VS Code. Thi
 
 The next step that I took was I created a ```style.scss``` file and I wrote some code in this file. With the activation of the live Sass compiler, there will be a ```style.css``` and a ```style.css.map``` generated. This is necessary, because this will turn your Sass code into css. After these tasks were completed, I was able to write Sass. 
 
+Our style map looks like the image below. I divided the code into multiple files to stay organized.
+
+![Knipsel](https://user-images.githubusercontent.com/74137185/112824241-96833580-908a-11eb-8b61-48514a7d361b.JPG)
 
 
