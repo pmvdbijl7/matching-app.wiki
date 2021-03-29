@@ -21,3 +21,11 @@ The following are the most used web services:
 Web services use adresses, i.e. a Web URL, to provice access to their services.
 
 The services about to be mentiones are the most used types of web service APIs.
+
+### Sources
+
+Hoffman, C. (2018, 20 maart). What Is an API? How-To Geek. https://www.howtogeek.com/343877/what-is-an-api/
+
+RapidAPI Staff. (2021, 8 januari). Types of APIs. The Last Call - RapidAPI Blog. https://rapidapi.com/blog/types-of-apis/
+
+Rungta, K. (2021, 18 maart). API vs Web Service: What’s the Difference? Guru99. https://www.guru99.com/api-vs-web-service-difference.html
