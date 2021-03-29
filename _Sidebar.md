@@ -23,6 +23,8 @@
 
 [🖌 Sass (Aron)](https://github.com/pmvdbijl7/matching-app/wiki/Sass-(Aron))
 
+[🧑🏻‍🍳  API (Christiaan)](https://github.com/pmvdbijl7/matching-app/wiki/API-Christiaan)
+
 ## Tech
 [🌳 Version Control](https://github.com/pmvdbijl7/matching-app/wiki/Version-Control)
 
