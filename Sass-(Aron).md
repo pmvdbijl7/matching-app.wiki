@@ -6,7 +6,7 @@ Sass is a preprocessor scripting language that is compiled into CSS. A preproces
 The Sass syntax has been developed to keep large and complicated style files organized. This is the case, because users can use the concept of Object Oriented Programming (OOP) with Sass. This means that you can develop your code into smaller packages. A few other examples of the usage of Sass are that you can use variables, for example, for colors. Because the colors are defined in one place as variables, you can be sure that you use the same colors everywhere. If you ever want to change a color, you only have to change it in one place.
 
 In the example, you can see the way variables can be used with Sass.
-```css
+```Sass
 // Initialiseer een globale variable
 var soort = "mens";
 
