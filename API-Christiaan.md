@@ -13,11 +13,9 @@ There are four main types of APIs (RapidAPI Staff, 2021):
 
 ## Web service APIs
 
-Additionaly from the main web APIs, there are also the following web service APIs:
+The following are the most used web services:
 
 **- SOAP**
-**- XML-RPC**
-**- JSON-RPC**
 **- REST**
 
 Web services use adresses, i.e. a Web URL, to provice access to their services.
