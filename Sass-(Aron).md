@@ -53,4 +53,5 @@ And ofcourse, I also used the concept of nesting.
 * Waarom je Sass moet gebruiken. (2018, 11 oktober). Het Nieuwe Web. https://hetnieuweweb.nl/waarom-sass-moet-gebruiken/
 * Wikipedia contributors. (2021, 20 maart). Sass (stylesheet language). Wikipedia. https://en.wikipedia.org/wiki/Sass_(stylesheet_language)
 * Wikipedia contributors. (2021a, maart 2). Preprocessor. Wikipedia. https://en.wikipedia.org/wiki/Preprocessor#:%7E:text=In%20computer%20science%2C%20a%20preprocessor,some%20subsequent%20programs%20like%20compilers.
+* Learn Sass In 20 Minutes | Sass Crash Course. (2019, 13 maart). [Video]. YouTube. https://www.youtube.com/watch?v=Zz6eOVaaelI&t=689s
 
