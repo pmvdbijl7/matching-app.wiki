@@ -18,9 +18,13 @@
 
 [✏ Account CRUD](https://github.com/pmvdbijl7/matching-app/wiki/Account-CRUD)
 
+<<<<<<< HEAD
 [👨‍💼 Profile Picture](https://github.com/pmvdbijl7/matching-app/wiki/Profile-Picture)
 
 [👍 Liking](https://github.com/pmvdbijl7/matching-app/wiki/Liking)
+=======
+[👍 Liking & Matching (Joris)](https://github.com/pmvdbijl7/matching-app/wiki/Liking-&-Matching-(Joris))
+>>>>>>> 1121aa43eef3dcc4f1bda81268e623161fe5070f
 
 ## Topics
 [🔗 Relational Database (Joris)](https://github.com/pmvdbijl7/matching-app/wiki/Relational-Database-(Joris))
