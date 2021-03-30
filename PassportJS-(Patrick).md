@@ -61,5 +61,5 @@ app.get('/google/callback',
 As you can see above, we specify a `failureRedirect` parameter so when, for some reason, the authentication goes wrong, the user get's redirected back to the login page.
 
 ## Resources
-* Google Cloud Platform. (z.d.). Google Cloud Platform. Geraadpleegd op 27 maart 2021, van https://accounts.google.com/ServiceLogin?service=cloudconsole&passive=1209600&osid=1&continue=https://console.cloud.google.com/&followup=https://console.cloud.google.com/
+* Google Cloud Platform. (z.d.). Google Cloud Platform. Geraadpleegd op 27 maart 2021, van https://console.cloud.google.com/
 * PassportJS. (z.d.). PassportJS. Geraadpleegd op 27 maart 2021, van http://www.passportjs.org/
