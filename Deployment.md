@@ -21,7 +21,7 @@ $ brew install heroku/brew/heroku
   <img src="./resources/heroku1.png" alt="Heroku Dashboard" witdh="1000px">
 
 - Fill in the name and choose your region and click create app
-  <img src="./resources/heroku2" alt="" witdh="1000px">
+  <img src="./resources/heroku2.png" alt="Create your app page" witdh="1000px">
 
 - Go to your project in the terminal and execute the following commands:
 
