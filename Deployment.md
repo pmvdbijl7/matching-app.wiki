@@ -28,5 +28,26 @@ $ brew install heroku/brew/heroku
 ```bash
 $ git add .
 $ git commit -am "make it better"
-$ git push heroku master
+$ git push heroku main
 ```
+
+- The app is now on Heroku! It probably isn't working though, if you have a .env file you'll have to add these variables to Heroku
+
+- Navigate to the settings
+  <img src="./resources/heroku3.png" alt="Heroku app dashboard" witdh="1000px">
+
+- Click reaveal config vars
+  <img src="./resources/heroku4.png" alt="App settings" witdh="1000px">
+
+- Fill in your vars, **important: create a new var for each var!**
+  <img src="./resources/heroku5.png" alt="Config vars filled in" witdh="1000px">
+
+- The last step is telling heroku what to do when trying to launch your app, this can be done by creating a procifle
+- In the root of your project create a file called Procfile
+- In this file declare the following:
+
+```
+  web: node <appname.js>
+```
+
+- Now your app should work!
