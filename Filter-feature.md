@@ -5,7 +5,8 @@ This is what the user sees on the homepage, all profiles that are registered on 
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/113136439-a8e4a700-9223-11eb-8a0d-6d8d3819ef81.JPG)
 
-The user can filter these profiles by gender.
+
+The user can filter these profiles by gender. So that the user can eliminate profiles that the user isn't interested in.
 
 ![Naamloos](https://user-images.githubusercontent.com/74137185/113137220-899a4980-9224-11eb-91e0-b79c4e743e06.jpg)
 ![Naam2loos](https://user-images.githubusercontent.com/74137185/113137235-8e5efd80-9224-11eb-900c-99dd5870b165.jpg)
