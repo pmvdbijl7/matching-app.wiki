@@ -1,4 +1,5 @@
-## NPM packages used:
+## NPM packages used
 1. [Mongoose](https://mongoosejs.com/)
-## devDependencies used:
+
+## devDependencies used
 1. Nodemon
