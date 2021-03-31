@@ -3,7 +3,7 @@ When a user has logged or signed in to Matchflix, the user will see all the othe
 
 This is what the user sees on the homepage, all profiles that are registered on Matchflix. 
 
-![Knipsel](https://user-images.githubusercontent.com/74137185/113136439-a8e4a700-9223-11eb-8a0d-6d8d3819ef81.JPG | width=100)
+![Knipsel](https://user-images.githubusercontent.com/74137185/113136439-a8e4a700-9223-11eb-8a0d-6d8d3819ef81.JPG width=100)
 
 The user can filter these profiles by gender.
 
