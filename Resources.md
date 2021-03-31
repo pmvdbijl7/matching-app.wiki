@@ -1,3 +1,9 @@
-These will be made APA later
+Here is a list of resources that were used during this project:
 
-https://stackoverflow.com/a/7091965
+* CodAffection. (2018, October 25). Complete Node.js Express MongoDB CRUD [Video]. YouTube. https://www.youtube.com/watch?v=voDummz1gO0
+
+* Data Pilot. (2020, January 16). How to use mongoose to find by id and update with an example | ObjectRocket. Object Rocket. https://kb.objectrocket.com/mongo-db/how-to-use-mongoose-to-find-by-id-and-update-with-an-example-1209
+
+* Ahmed, T. (2013, January 8). How to set default value to the input[type="date"]. Stack Overflow. https://stackoverflow.com/questions/14212527/how-to-set-default-value-to-the-inputtype-date/39429678#39429678
+
+* RaddyTheBrand. (2020, August 14). Node JS Server Side Form Validation using Express-Validator, Body-Parser and EJS [Video]. YouTube. https://www.youtube.com/watch?v=z8m_Vy_9FIs
