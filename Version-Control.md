@@ -1,4 +1,4 @@
-<img src="./resources/gitgraph.png" alt="A graph of all branches" style="float: right;"/>
+<img src="./resources/gitgraph.png" alt="A graph of all branches" align="right;"/>
 
 To keep our code bug free and working, we have created multiple branches on which a certain new feature is build. The branches are named accordingly. On the right you can see a graph of all our branches and merges.
 
