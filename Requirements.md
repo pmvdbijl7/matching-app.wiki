@@ -1,5 +1,5 @@
 # Requirements
-We have created a requirements list based on the job stories. This list is sorted on the importance of the requirements. 
+We have created a requirements list based on the job stories. This list is sorted on the importance of the requirements with the [MoSCoW method](https://en.wikipedia.org/wiki/MoSCoW_method). 
 
 ### Must
 1. Be able to register to the app and create a profile.
