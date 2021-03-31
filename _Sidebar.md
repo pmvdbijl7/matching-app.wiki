@@ -14,7 +14,7 @@
 ## Features
 [🗝 Authentication](https://github.com/pmvdbijl7/matching-app/wiki/Authentication)
 
-[🛠 Filter](https://github.com/pmvdbijl7/matching-app/wiki/Filter-feature)
+[🛠 Filter](https://github.com/pmvdbijl7/matching-app/wiki/Filter)
 
 [✏ Account CRUD](https://github.com/pmvdbijl7/matching-app/wiki/Account-CRUD)
 
