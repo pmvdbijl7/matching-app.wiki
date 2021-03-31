@@ -2,4 +2,5 @@
 1. [Mongoose](https://mongoosejs.com/)
 
 ## devDependencies used
-1. Nodemon
+1. [Nodemon](https://www.npmjs.com/package/nodemon)
+
