@@ -21,12 +21,12 @@ Within EJS we have the ability to write JavaScript. For example, we want to load
 
 ```HTML
 <% for(i=0; i < users.length; i++){ %>
-					<section class="account-item">
-						<a href="/user/<%= users[i]._id; %>">
-							<div>
-								<% if (users[i].picture){ %>
-									<img src="<%= users[i].picture %>" alt="profile picture of <%= users[i].name; %>">
-									<% } else { %>
-										<span class="material-icons">account_circle</span>
-										<% } %>
+	<section class="account-item">
+		<a href="/user/<%= users[i]._id; %>">
+			<% if (users[i].picture){ %>
+				<img src="<%= users[i].picture %>" alt="profile picture of <%= users[i].name; %>">
+					<% } else { %>
+						<span class="material-icons">account_circle</span>
+					<% } %>
+          <% } %>
 ```
