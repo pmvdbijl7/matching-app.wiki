@@ -38,3 +38,7 @@ router.post('/account/edit',
 	accountController.editPost
 );
 ```
+
+<img src="./resources/profile-picture-edit.jpg" alt="Edit profile picture" height="300" />
+
+<img src="./resources/profile-picture-view.jpg" alt="View profile" height="300" />
