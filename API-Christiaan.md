@@ -2,7 +2,7 @@
 
 APIs are like waiters at a restaurant, you ask them to get something and they do just that (hopefully). API is an abbreviation for Application Programming Interface (Hoffman, 2018). It helps you save time because you dont have to fill an entire database manually, instead it provides us with loads of usefull data. In our app I implemented an API for retrieving movie data on specific movies and TV shows.
 
-<img src="./resources/restapi_model.png" alt="A model of how an API works" width="1000px" align="center">
+<img src="./resources/restapi_model.png" alt="A model of how an API works" width="500px" align="center">
 
 An overview of how an API works, [source](https://berkeley-gif.github.io/caladapt-docs/_images/restapi_model.png)
 
