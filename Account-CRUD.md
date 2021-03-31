@@ -6,7 +6,7 @@
 ![Reading profiles from database into the application](https://github.com/pmvdbijl7/matching-app/wiki/resources/read-accounts.png)
 
 ## Update a Profile
-![Form for updating account and profile details](https://github.com/pmvdbijl7/matching-app/wiki/resources/edit-profile.png)
+![Form for updating account and profile details](https://github.com/pmvdbijl7/matching-app/wiki/resources/edit-account.png)
 
 ## Delete an Account
 ![Form for delete an account](https://github.com/pmvdbijl7/matching-app/wiki/resources/delete-account.png)
