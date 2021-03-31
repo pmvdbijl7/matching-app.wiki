@@ -1,4 +1,5 @@
 <img src="./resources/EJS.png" alt="Embedded JavaScript templating logo" witdh="1000px">
+Image source: [EJS](https://ejs.co/)
 
 For our project, Matchflix, we all agreed on using EJS as our templating engine. This decision was based upon our knowledge of said templating engine because we had all used it in our individual assignments. It uses code very similar to HTML which makes it very easy to use. To implement dynamic data you simply give the res.render the data you want to load into the page. Usually it looks something like this:
 
