@@ -1,4 +1,6 @@
+<p align="center">
 <img src="./resources/EJS.png" alt="Embedded JavaScript templating logo" witdh="1000px">
+</p>
 
 Image source: [EJS](https://ejs.co/)
 
