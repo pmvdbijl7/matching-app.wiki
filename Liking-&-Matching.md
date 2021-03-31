@@ -131,5 +131,5 @@ And then filters the users with EJS to only send the other user profiles that li
 		<% } %>
 ```
 
-### Here the user has liked Koris and Koris has liked the user, so Koris' profile is displayed on the Matches page.
+### Here the user has liked Koris and Koris has liked the user, so Koris' profile is displayed on the Matches page:
 ![Form for creating an account](https://github.com/pmvdbijl7/matching-app/wiki/resources/matches.png)
