@@ -57,6 +57,6 @@ As you can see in the code above, the application first checks whether the email
 
 **For an explanation of the Google login method check the section about [PassportJS](https://github.com/pmvdbijl7/matching-app/wiki/PassportJS-(Patrick)).**
 
-<img src="./resources/auth-register.jpg" alt="Register form" height="300" />
+<img src="./resources/auth-register.jpg" alt="Register form" height="400" />
 
-<img src="./resources/auth-login.jpg" alt="Login form" height="300" />
+<img src="./resources/auth-login.jpg" alt="Login form" height="400" />
