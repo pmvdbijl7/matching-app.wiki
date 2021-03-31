@@ -16,3 +16,17 @@ This will send the user and movie data tot the given template. To use this data 
   And my favorite movie is: <%= user.favoritemovie%>
 </p>
 ```
+
+Within EJS we have the ability to write JavaScript. For example, we want to load multiple users into a homepage. To do this you simply write a For loop to show all the users in the database.
+
+```HTML
+<% for(i=0; i < users.length; i++){ %>
+					<section class="account-item">
+						<a href="/user/<%= users[i]._id; %>">
+							<div>
+								<% if (users[i].picture){ %>
+									<img src="<%= users[i].picture %>" alt="profile picture of <%= users[i].name; %>">
+									<% } else { %>
+										<span class="material-icons">account_circle</span>
+										<% } %>
+```
