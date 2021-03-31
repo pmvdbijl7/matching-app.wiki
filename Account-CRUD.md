@@ -65,7 +65,7 @@ const preferencesGet = (req, res) => {
 };
 ```
 
-The function in the authController used for the client's POST request to save the Create profile form data in the database:
+The function in the authController used for the client's POST request to save the Create Profile form data in the database:
 ```js
 // Update Preferences
 const preferencesPost = (req, res) => {
@@ -124,7 +124,7 @@ const homeGet = (req, res) => {
 };
 ```
 
-###Reading profiles from database into the application
+### Reading profiles from database into the application:
 
 ![Reading profiles from database into the application](https://github.com/pmvdbijl7/matching-app/wiki/resources/read-accounts.png)
 
@@ -153,9 +153,98 @@ const editGet = (req, res) => {
 };
 ```
 
-### Form for updating account and profile details
+Part of the EJS code that inserts the currently saved gender data in the form where the corresponding radio button is `checked`:
+```
+<%for(i=0; i < genders.length; i++){ %>
+                                <div class="radio-group">
+                                    <input type="radio" id="<%= genders[i] %>" name="gender" value="<%= genders[i] %>" <% if (user.gender == genders[i]){ %> checked <% } %> required>
+                                    <label for="<%= genders[i] %>">
+                                        <%= genders[i] %>
+                                    </label>
+                                </div>
+                                <% } %>
+```
+
+
+The function in the accountController used for the client's POST request to update the current data in the database with the new Edit Profile form data:
+```js
+// Update account profile data
+const editPost = (req, res) => {
+	const authUser = req.user._id;
+
+    // Validate Edit data
+	const { error } = editValidation(req.body);
+	if (error) return res.status(400).send(error.details[0].message);
+
+	User.findById(authUser).then((result) => {
+		User.findByIdAndUpdate(authUser, {
+			profile_image: req.file ? req.file.filename : result.profile_image,
+			name: req.body.name,
+			email: req.body.email,
+			gender: req.body.gender,
+			birthdate: req.body.birthdate,
+			residence: req.body.residence,
+			interested_in: req.body.interested_in,
+			biography: req.body.biography,
+			genres: req.body.genres,
+		}).then((updatedUser) => {
+			res.redirect('/account/profile');
+		});
+	});
+};
+```
+
+### Form for updating account and profile details:
 
 ![Form for updating account and profile details](https://github.com/pmvdbijl7/matching-app/wiki/resources/edit-account.png)
 
 ## Delete an Account
-![Form for delete an account](https://github.com/pmvdbijl7/matching-app/wiki/resources/delete-account.png)
+For the user to delete their account they can enter a form with their password twice and confirm for deletion.
+
+### Code:
+The function in the accountController used for the client's GET request to send the Delete Account page:
+```js
+// Get delete account page
+const deleteGet = (req, res) => {
+	const authUser = req.user._id;
+
+	User.findById(authUser).then((user) => {
+		res.render('pages/account/delete', {
+			title: 'Advanced account settings',
+			user: user.toJSON(),
+			headerLeft: { path: '/account/profile', text: 'Back' },
+		});
+	});
+};
+```
+
+The function in the accountController used for the client's POST request to send the password and the repeated password data to the server and check if their both the same, if this is true the account will be deleted:
+```js
+// Delete account data
+const deletePost = async (req, res) => {
+	const authUser = req.user._id;
+	const { error } = deleteValidation(req.body);
+	if (error) return res.status(400).send(error.details[0].message);
+
+	// Check if Password is Correct
+	const user = await User.findById(authUser).exec();
+	console.log(req.body.password, user.password);
+	const validPass = await bcrypt.compare(req.body.password, user.password);
+	if (!validPass) return res.status(400).send("Your password isn't valid.");
+
+	User.findByIdAndRemove(authUser, (error, doc) => {
+		if (!error) {
+			res.redirect('/logout');
+		} else {
+			console.log(
+				'Error: No or invalid profile id given. Profile id: ' +
+					req.body._id
+			);
+		}
+	});
+};
+```
+
+### Form for deleting an account:
+
+![Form for deleting an account](https://github.com/pmvdbijl7/matching-app/wiki/resources/delete-account.png)
