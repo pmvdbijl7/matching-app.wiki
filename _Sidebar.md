@@ -12,14 +12,24 @@
 [🎨 Design & Styling](https://github.com/pmvdbijl7/matching-app/wiki/Design-&-Styling)
 
 ## Features
-[🗝 Login](https://github.com/pmvdbijl7/matching-app/wiki/Login)
+[🗝 Authentication](https://github.com/pmvdbijl7/matching-app/wiki/Authentication)
+
+[🛠 Filter](https://github.com/pmvdbijl7/matching-app/wiki/Filter)
 
 [✏ Account CRUD](https://github.com/pmvdbijl7/matching-app/wiki/Account-CRUD)
 
-[👍 Liking](https://github.com/pmvdbijl7/matching-app/wiki/Liking)
+[👨‍💼 Profile Picture](https://github.com/pmvdbijl7/matching-app/wiki/Profile-Picture)
+
+[👍 Liking & Matching](https://github.com/pmvdbijl7/matching-app/wiki/Liking-&-Matching)
 
 ## Topics
-[🔗 Relational Database](https://github.com/pmvdbijl7/matching-app/wiki/Relational-Database)
+[🔗 Relational Database (Joris)](https://github.com/pmvdbijl7/matching-app/wiki/Relational-Database-(Joris))
+
+[🖌 Sass (Aron)](https://github.com/pmvdbijl7/matching-app/wiki/Sass-(Aron))
+
+[🧑🏻‍🍳  API (Christiaan)](https://github.com/pmvdbijl7/matching-app/wiki/API-Christiaan)
+
+[💳 PassportJS (Patrick)](https://github.com/pmvdbijl7/matching-app/wiki/PassportJS-(Patrick))
 
 ## Tech
 [🌳 Version Control](https://github.com/pmvdbijl7/matching-app/wiki/Version-Control)
