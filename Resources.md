@@ -8,5 +8,4 @@ Here is a list of resources that were used during this project:
 
 * RaddyTheBrand. (2020, August 14). Node JS Server Side Form Validation using Express-Validator, Body-Parser and EJS [Video]. YouTube. https://www.youtube.com/watch?v=z8m_Vy_9FIs
 
-Like feature using AJAX:
 * AJAX Send an XMLHttpRequest To a Server. (n.d.). W3Schools. Retrieved 28 March 2021, from https://www.w3schools.com/js/js_ajax_http_send.asp
